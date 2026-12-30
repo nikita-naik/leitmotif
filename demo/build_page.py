@@ -2,7 +2,6 @@
 
 The "slip one past the checks" answers are real too: each altered answer goes through engine/checks.py here.
 """
-import base64
 import copy
 import json
 from datetime import date, timedelta
@@ -68,7 +67,7 @@ def build_page(run_file, settings, book, ledger, out=None):
     details = {c["id"]: twist.get(c.get("told_by"), "") for c in book.cases()}
     results = ROOT / "evaluate" / "results.json"
     data = {"run": run, "tries": tries, "slide": slide.svg(slide.facts(run["request"], run["answer"], ev)), "repo": settings.get("repo_url") or "", "needed": ledger.needed, "sweep": sweep(book),
-            "avatar": "data:image/png;base64," + base64.b64encode((HERE / "avatar.png").read_bytes()).decode(), "details": details,
+            "details": details,
             "results": json.loads(results.read_text()) if results.exists() else None}
     blob = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
     # The only wording changed after the run: a typo in the note a person typed when sending an answer back.
