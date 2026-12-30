@@ -1,0 +1,140 @@
+# 20 requests with planted causes. Agents never see this file.
+- id: demo
+  plant: campaign_paused
+  seed: 7
+  from_day: '2026-11-17'
+  organic_dip: true
+  old_figure: true
+  expected:
+    conclusion: campaign_paused
+    segment: channel:paid_search
+- id: campaign-person-only
+  plant: campaign_paused
+  seed: 11
+  from_day: '2026-11-18'
+  told_by: person
+  expected:
+    conclusion: campaign_paused
+    segment: channel:paid_search
+- id: campaign-no-reply
+  plant: campaign_paused
+  seed: 12
+  from_day: '2026-11-17'
+  told_by: document
+  expected:
+    conclusion: campaign_paused
+    segment: channel:paid_search
+- id: campaign-late-week
+  plant: campaign_paused
+  seed: 13
+  from_day: '2026-11-18'
+  old_figure: true
+  expected:
+    conclusion: campaign_paused
+    segment: channel:paid_search
+- id: partner-1
+  plant: partner_ended
+  seed: 21
+  from_day: '2026-11-17'
+  expected:
+    conclusion: partner_ended
+    segment: channel:partners
+- id: partner-person-only
+  plant: partner_ended
+  seed: 22
+  from_day: '2026-11-17'
+  told_by: person
+  expected:
+    conclusion: partner_ended
+    segment: channel:partners
+- id: bug-mobile
+  plant: signup_bug
+  seed: 31
+  device: mobile
+  from_day: '2026-11-17'
+  expected:
+    conclusion: signup_bug
+    segment: device:mobile
+- id: bug-web
+  plant: signup_bug
+  seed: 32
+  device: web
+  from_day: '2026-11-18'
+  expected:
+    conclusion: signup_bug
+    segment: device:web
+- id: bug-no-reply
+  plant: signup_bug
+  seed: 33
+  device: mobile
+  from_day: '2026-11-19'
+  told_by: document
+  expected:
+    conclusion: signup_bug
+    segment: device:mobile
+- id: price-1
+  plant: price_increase
+  seed: 41
+  from_day: '2026-11-17'
+  expected:
+    conclusion: price_increase
+    segment: rate:conversion
+- id: price-person-only
+  plant: price_increase
+  seed: 42
+  from_day: '2026-11-18'
+  told_by: person
+  expected:
+    conclusion: price_increase
+    segment: rate:conversion
+- id: tracking-1
+  plant: tracking_outage
+  seed: 51
+  from_day: '2026-11-18'
+  expected:
+    conclusion: tracking_outage
+- id: tracking-2
+  plant: tracking_outage
+  seed: 52
+  from_day: '2026-11-20'
+  expected:
+    conclusion: tracking_outage
+- id: holiday-1
+  plant: holiday
+  seed: 61
+  from_day: '2026-11-19'
+  expected:
+    conclusion: holiday
+- id: holiday-2
+  plant: holiday
+  seed: 62
+  from_day: '2026-11-16'
+  expected:
+    conclusion: holiday
+- id: promotion-1
+  plant: promotion_ended
+  seed: 71
+  expected:
+    conclusion: promotion_ended
+- id: promotion-2
+  plant: promotion_ended
+  seed: 72
+  expected:
+    conclusion: promotion_ended
+- id: unknown-1
+  plant: unknown
+  seed: 81
+  from_day: '2026-11-17'
+  expected:
+    conclusion: unknown
+- id: unknown-2
+  plant: unknown
+  seed: 82
+  from_day: '2026-11-16'
+  expected:
+    conclusion: unknown
+- id: nothing-happened
+  plant: no_real_change
+  seed: 91
+  expected:
+    conclusion: no_real_change

@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.env
+.venv/
+state/
+PRD.md
+# Your own runs stay on your computer. The one behind the demo page is kept.
+runs/*
+!runs/demo-20261230-095527/
+runs/demo-20261230-095527/*
+!runs/demo-20261230-095527/run.json

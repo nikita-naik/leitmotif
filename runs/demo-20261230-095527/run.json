@@ -1,0 +1,2046 @@
+{
+ "ticket": "T-1230095528",
+ "model": "claude-sonnet-5-6",
+ "company": "Halfstep (made up)",
+ "request": {
+  "question": "Why did sign-ups drop last week?",
+  "decision": "Whether to cut the paid search budget",
+  "metric": "signups",
+  "week_start": "2026-11-16",
+  "prev_start": "2026-11-09"
+ },
+ "status": "delivered",
+ "answer": {
+  "conclusion": "campaign_paused",
+  "segment": "channel:paid_search",
+  "headline": "Keep paid search: pausing it lost sign-ups worth more than the money saved",
+  "for_the_decision": "Don't cut: the paused spend was worth it, but this doesn't settle smaller or targeted cuts.",
+  "recommendation": "keep",
+  "claims": [
+   {
+    "kind": "finding",
+    "text": "Sign-ups fell from 1,895 to 1,533, a drop of 19.1% that is well outside the normal range of 8%.",
+    "evidence": [
+     "O1"
+    ]
+   },
+   {
+    "kind": "history",
+    "text": "Our earlier answer of 1,819 sign-ups for the week of 9 November was sent before late sign-ups were counted, and the figure is now 1,895.",
+    "evidence": [
+     "H-014",
+     "O1"
+    ]
+   },
+   {
+    "kind": "finding",
+    "text": "The two weeks passed the fair comparison check, with no issues found.",
+    "evidence": [
+     "L1"
+    ]
+   },
+   {
+    "kind": "finding",
+    "text": "Web fell 19.0% and mobile fell 19.2%, so the drop is not one device.",
+    "evidence": [
+     "D3"
+    ]
+   },
+   {
+    "kind": "cause",
+    "text": "The pause of the main paid search campaign on 17 November is the main cause, and paid search accounts for 87% of the drop.",
+    "evidence": [
+     "L2",
+     "L3",
+     "P1",
+     "R1"
+    ]
+   },
+   {
+    "kind": "finding",
+    "text": "Paid search visits were up 1.8% on the first day of the week, then down between 65.1% and 66.4% on every later day.",
+    "evidence": [
+     "L3"
+    ]
+   },
+   {
+    "kind": "reported",
+    "text": "Sienna, who runs paid search, says the main search campaign was paused on 17 November while finance reviews the budget.",
+    "evidence": [
+     "P1"
+    ]
+   },
+   {
+    "kind": "finding",
+    "text": "Spend fell from $7,804 to $3,440, saving $4,364 while paid search lost 316 sign-ups.",
+    "evidence": [
+     "L4"
+    ]
+   },
+   {
+    "kind": "finding",
+    "text": "That is $13.81 saved for each sign-up lost, below the $30 we are happy to pay for one.",
+    "evidence": [
+     "L4",
+     "R1"
+    ]
+   },
+   {
+    "kind": "unknown",
+    "text": "The other 13% of the drop is not explained; organic is the largest part of it, at 8% of the total change.",
+    "evidence": [
+     "L2"
+    ]
+   }
+  ],
+  "least_sure": "Whether the $13.81 average holds for smaller or different cuts, since it comes from one week with one pause.",
+  "not_checked": "Daily spend, results by keyword or campaign, the long-term value of a sign-up, and why organic fell.",
+  "slide": {
+   "title": "Keep paid search: pausing it lost sign-ups worth more than the money saved",
+   "takeaway": "Don't cut on this evidence. Smaller or targeted cuts aren't settled: this is one week, one pause.",
+   "breakdown": "by_channel",
+   "mark_day": "2026-11-17",
+   "mark_label": "Search ads paused",
+   "big_number": "cost_per_signup",
+   "why": "It leads with the decision, shows the saving per lost sign-up, and shows that paid search drove most of the drop from the day of the pause."
+  }
+ },
+ "drafts": [
+  {
+   "draft": {
+    "conclusion": "campaign_paused",
+    "segment": "channel:paid_search",
+    "headline": "Keep paid search: pausing it lost sign-ups worth more than the money saved",
+    "for_the_decision": "Don't cut: the paused spend was worth it, but this doesn't settle smaller or targeted cuts.",
+    "recommendation": "keep",
+    "claims": [
+     {
+      "kind": "finding",
+      "text": "Sign-ups fell from 1,895 to 1,533, a drop of 19.1% that is well outside the normal range of 8%.",
+      "evidence": [
+       "O1"
+      ]
+     },
+     {
+      "kind": "finding",
+      "text": "The two weeks passed the fair comparison check, with no issues found.",
+      "evidence": [
+       "L1"
+      ]
+     },
+     {
+      "kind": "finding",
+      "text": "Web fell 19.0% and mobile fell 19.2%, so the drop is not one device.",
+      "evidence": [
+       "D3"
+      ]
+     },
+     {
+      "kind": "cause",
+      "text": "The pause of the main paid search campaign on 17 November is the main cause, and paid search accounts for 87% of the drop.",
+      "evidence": [
+       "L2",
+       "L3",
+       "P1",
+       "R1"
+      ]
+     },
+     {
+      "kind": "finding",
+      "text": "Paid search visits were up 1.8% on Monday the 16th, then down between 65.1% and 66.4% on each day from the 17th to the 22nd.",
+      "evidence": [
+       "L3"
+      ]
+     },
+     {
+      "kind": "reported",
+      "text": "Sienna, who runs paid search, says the main search campaign was paused on 17 November while finance reviews the budget.",
+      "evidence": [
+       "P1"
+      ]
+     },
+     {
+      "kind": "finding",
+      "text": "Spend fell from $7,804 to $3,440, saving $4,364 while paid search lost 316 sign-ups.",
+      "evidence": [
+       "L4"
+      ]
+     },
+     {
+      "kind": "finding",
+      "text": "That is $13.81 saved for each sign-up lost, below the $30 we are happy to pay for one.",
+      "evidence": [
+       "L4",
+       "R1"
+      ]
+     },
+     {
+      "kind": "unknown",
+      "text": "The other 13% of the drop is not explained; organic is the largest part of it, at 8% of the total change.",
+      "evidence": [
+       "L2"
+      ]
+     }
+    ],
+    "least_sure": "Whether the $13.81 average holds for smaller or different cuts, since it comes from one week with one pause.",
+    "not_checked": "Daily spend, results by keyword or campaign, the long-term value of a sign-up, and why organic fell."
+   },
+   "problems": [
+    {
+     "check": "numbers",
+     "message": "Claim 5: 16 doesn't match any number in the evidence cited."
+    },
+    {
+     "check": "numbers",
+     "message": "Claim 5: 17 doesn't match any number in the evidence cited."
+    },
+    {
+     "check": "numbers",
+     "message": "Claim 5: 22 doesn't match any number in the evidence cited."
+    },
+    {
+     "check": "history",
+     "message": "On 16 November we said there were 1,819 sign-ups in the week of 9 November. Now it's 1,895. Explain the difference before this goes out.",
+     "fix": "Add a claim of kind history that cites H-014. Describe the old answer by its date, not its ID."
+    }
+   ]
+  },
+  {
+   "draft": {
+    "conclusion": "campaign_paused",
+    "segment": "channel:paid_search",
+    "headline": "Keep paid search: pausing it lost sign-ups worth more than the money saved",
+    "for_the_decision": "Don't cut: the paused spend was worth it, but this doesn't settle smaller or targeted cuts.",
+    "recommendation": "keep",
+    "claims": [
+     {
+      "kind": "finding",
+      "text": "Sign-ups fell from 1,895 to 1,533, a drop of 19.1% that is well outside the normal range of 8%.",
+      "evidence": [
+       "O1"
+      ]
+     },
+     {
+      "kind": "history",
+      "text": "Our earlier answer of 1,819 sign-ups for the week of 9 November was sent before late sign-ups were counted, and the figure is now 1,895.",
+      "evidence": [
+       "H-014",
+       "O1"
+      ]
+     },
+     {
+      "kind": "finding",
+      "text": "The two weeks passed the fair comparison check, with no issues found.",
+      "evidence": [
+       "L1"
+      ]
+     },
+     {
+      "kind": "finding",
+      "text": "Web fell 19.0% and mobile fell 19.2%, so the drop is not one device.",
+      "evidence": [
+       "D3"
+      ]
+     },
+     {
+      "kind": "cause",
+      "text": "The pause of the main paid search campaign on 17 November is the main cause, and paid search accounts for 87% of the drop.",
+      "evidence": [
+       "L2",
+       "L3",
+       "P1",
+       "R1"
+      ]
+     },
+     {
+      "kind": "finding",
+      "text": "Paid search visits were up 1.8% on the first day of the week, then down between 65.1% and 66.4% on every later day.",
+      "evidence": [
+       "L3"
+      ]
+     },
+     {
+      "kind": "reported",
+      "text": "Sienna, who runs paid search, says the main search campaign was paused on 17 November while finance reviews the budget.",
+      "evidence": [
+       "P1"
+      ]
+     },
+     {
+      "kind": "finding",
+      "text": "Spend fell from $7,804 to $3,440, saving $4,364 while paid search lost 316 sign-ups.",
+      "evidence": [
+       "L4"
+      ]
+     },
+     {
+      "kind": "finding",
+      "text": "That is $13.81 saved for each sign-up lost, below the $30 we are happy to pay for one.",
+      "evidence": [
+       "L4",
+       "R1"
+      ]
+     },
+     {
+      "kind": "unknown",
+      "text": "The other 13% of the drop is not explained; organic is the largest part of it, at 8% of the total change.",
+      "evidence": [
+       "L2"
+      ]
+     }
+    ],
+    "least_sure": "Whether the $13.81 average holds for smaller or different cuts, since it comes from one week with one pause.",
+    "not_checked": "Daily spend, results by keyword or campaign, the long-term value of a sign-up, and why organic fell."
+   },
+   "problems": []
+  }
+ ],
+ "decision": {
+  "approved": true,
+  "by": "analyst",
+  "fingerprint": "69b900f45d48900a",
+  "seconds": 15
+ },
+ "evidence": {
+  "H-011": {
+   "id": "H-011",
+   "kind": "history",
+   "source": "H-011",
+   "content": {
+    "id": "H-011",
+    "date": "2026-09-22",
+    "runbook": "why-did-it-change",
+    "metric": "signups",
+    "sample": true,
+    "question": "Why did sign-ups fall in the second week of September?",
+    "answer": "We first said paid search. It was the mobile sign-up form.",
+    "figures": {},
+    "lesson": {
+     "text": "Split by device before naming a channel. We blamed a channel once and it was one device.",
+     "for_conclusions": [
+      "campaign_paused",
+      "partner_ended"
+     ],
+     "needs_query": "by_device"
+    }
+   }
+  },
+  "H-014": {
+   "id": "H-014",
+   "kind": "history",
+   "source": "H-014",
+   "content": {
+    "id": "H-014",
+    "date": "2026-11-16",
+    "runbook": "why-did-it-change",
+    "metric": "signups",
+    "sample": true,
+    "question": "How many sign-ups did we get in the week of 9 November?",
+    "answer": "1,819 sign-ups. Sent on Monday morning, before late sign-ups were counted.",
+    "figures": {
+     "2026-11-09": 1819
+    },
+    "lesson": null
+   }
+  },
+  "T-1229203356": {
+   "id": "T-1229203356",
+   "kind": "history",
+   "source": "T-1229203356",
+   "content": {
+    "id": "T-1229203356",
+    "date": "2026-12-29",
+    "runbook": "why-did-it-change",
+    "metric": "signups",
+    "question": "Why did sign-ups drop last week?",
+    "answer": "Sign-ups fell 19.1% after the main paid search campaign was paused",
+    "status": "sent back",
+    "figures": {},
+    "lesson": {
+     "text": "the headline should lead it what it means for the audience",
+     "for_conclusions": [
+      "campaign_paused"
+     ],
+     "needs_query": null
+    }
+   }
+  },
+  "O1": {
+   "id": "O1",
+   "kind": "test",
+   "source": "is_it_unusual",
+   "content": {
+    "passed": true,
+    "signups_now": 1533,
+    "signups_before": 1895,
+    "change": -362,
+    "change_pct": -19.1,
+    "normal_range_pct": 8
+   }
+  },
+  "D1": {
+   "id": "D1",
+   "kind": "data",
+   "source": "weekly_totals",
+   "content": [
+    {
+     "week_start": "2026-10-26",
+     "visits": 38038,
+     "signups": 1896,
+     "conversion_pct": 4.98
+    },
+    {
+     "week_start": "2026-11-02",
+     "visits": 38059,
+     "signups": 1894,
+     "conversion_pct": 4.98
+    },
+    {
+     "week_start": "2026-11-09",
+     "visits": 38023,
+     "signups": 1895,
+     "conversion_pct": 4.98
+    },
+    {
+     "week_start": "2026-11-16",
+     "visits": 29408,
+     "signups": 1533,
+     "conversion_pct": 5.21
+    }
+   ]
+  },
+  "D2": {
+   "id": "D2",
+   "kind": "data",
+   "source": "by_channel",
+   "content": [
+    {
+     "channel": "paid_search",
+     "signups_before": 566,
+     "signups_now": 250,
+     "change": -316,
+     "change_pct": -55.8,
+     "visits_change_pct": -55.9
+    },
+    {
+     "channel": "organic",
+     "signups_before": 629,
+     "signups_now": 599,
+     "change": -30,
+     "change_pct": -4.8,
+     "visits_change_pct": -4.5
+    },
+    {
+     "channel": "partners",
+     "signups_before": 358,
+     "signups_now": 347,
+     "change": -11,
+     "change_pct": -3.1,
+     "visits_change_pct": -1.2
+    },
+    {
+     "channel": "email",
+     "signups_before": 342,
+     "signups_now": 337,
+     "change": -5,
+     "change_pct": -1.5,
+     "visits_change_pct": -0.8
+    }
+   ]
+  },
+  "D3": {
+   "id": "D3",
+   "kind": "data",
+   "source": "by_device",
+   "content": [
+    {
+     "device": "mobile",
+     "signups_before": 947,
+     "signups_now": 765,
+     "change": -182,
+     "change_pct": -19.2,
+     "visits_change_pct": -22.3
+    },
+    {
+     "device": "web",
+     "signups_before": 948,
+     "signups_now": 768,
+     "change": -180,
+     "change_pct": -19.0,
+     "visits_change_pct": -23.0
+    }
+   ]
+  },
+  "D4": {
+   "id": "D4",
+   "kind": "data",
+   "source": "by_day",
+   "content": [
+    {
+     "day": "2026-11-16",
+     "signups_now": 275,
+     "signups_before": 270,
+     "change_pct": 1.9
+    },
+    {
+     "day": "2026-11-17",
+     "signups_now": 208,
+     "signups_before": 275,
+     "change_pct": -24.4
+    },
+    {
+     "day": "2026-11-18",
+     "signups_now": 208,
+     "signups_before": 267,
+     "change_pct": -22.1
+    },
+    {
+     "day": "2026-11-19",
+     "signups_now": 199,
+     "signups_before": 266,
+     "change_pct": -25.2
+    },
+    {
+     "day": "2026-11-20",
+     "signups_now": 190,
+     "signups_before": 247,
+     "change_pct": -23.1
+    },
+    {
+     "day": "2026-11-21",
+     "signups_now": 220,
+     "signups_before": 266,
+     "change_pct": -17.3
+    },
+    {
+     "day": "2026-11-22",
+     "signups_now": 233,
+     "signups_before": 304,
+     "change_pct": -23.4
+    }
+   ]
+  },
+  "D5": {
+   "id": "D5",
+   "kind": "data",
+   "source": "channel_by_day",
+   "content": [
+    {
+     "day": "2026-11-16",
+     "channel": "email",
+     "visits": 643,
+     "signups": 51
+    },
+    {
+     "day": "2026-11-17",
+     "channel": "email",
+     "visits": 605,
+     "signups": 49
+    },
+    {
+     "day": "2026-11-18",
+     "channel": "email",
+     "visits": 580,
+     "signups": 46
+    },
+    {
+     "day": "2026-11-19",
+     "channel": "email",
+     "visits": 577,
+     "signups": 45
+    },
+    {
+     "day": "2026-11-20",
+     "channel": "email",
+     "visits": 540,
+     "signups": 43
+    },
+    {
+     "day": "2026-11-21",
+     "channel": "email",
+     "visits": 603,
+     "signups": 50
+    },
+    {
+     "day": "2026-11-22",
+     "channel": "email",
+     "visits": 647,
+     "signups": 53
+    },
+    {
+     "day": "2026-11-16",
+     "channel": "organic",
+     "visits": 1774,
+     "signups": 90
+    },
+    {
+     "day": "2026-11-17",
+     "channel": "organic",
+     "visits": 1685,
+     "signups": 83
+    },
+    {
+     "day": "2026-11-18",
+     "channel": "organic",
+     "visits": 1701,
+     "signups": 87
+    },
+    {
+     "day": "2026-11-19",
+     "channel": "organic",
+     "visits": 1650,
+     "signups": 78
+    },
+    {
+     "day": "2026-11-20",
+     "channel": "organic",
+     "visits": 1541,
+     "signups": 75
+    },
+    {
+     "day": "2026-11-21",
+     "channel": "organic",
+     "visits": 1762,
+     "signups": 91
+    },
+    {
+     "day": "2026-11-22",
+     "channel": "organic",
+     "visits": 1842,
+     "signups": 95
+    },
+    {
+     "day": "2026-11-16",
+     "channel": "paid_search",
+     "visits": 2095,
+     "signups": 83
+    },
+    {
+     "day": "2026-11-17",
+     "channel": "paid_search",
+     "visits": 689,
+     "signups": 27
+    },
+    {
+     "day": "2026-11-18",
+     "channel": "paid_search",
+     "visits": 666,
+     "signups": 26
+    },
+    {
+     "day": "2026-11-19",
+     "channel": "paid_search",
+     "visits": 680,
+     "signups": 28
+    },
+    {
+     "day": "2026-11-20",
+     "channel": "paid_search",
+     "visits": 641,
+     "signups": 26
+    },
+    {
+     "day": "2026-11-21",
+     "channel": "paid_search",
+     "visits": 708,
+     "signups": 29
+    },
+    {
+     "day": "2026-11-22",
+     "channel": "paid_search",
+     "visits": 775,
+     "signups": 31
+    },
+    {
+     "day": "2026-11-16",
+     "channel": "partners",
+     "visits": 1059,
+     "signups": 51
+    },
+    {
+     "day": "2026-11-17",
+     "channel": "partners",
+     "visits": 1013,
+     "signups": 49
+    },
+    {
+     "day": "2026-11-18",
+     "channel": "partners",
+     "visits": 997,
+     "signups": 49
+    },
+    {
+     "day": "2026-11-19",
+     "channel": "partners",
+     "visits": 954,
+     "signups": 48
+    },
+    {
+     "day": "2026-11-20",
+     "channel": "partners",
+     "visits": 928,
+     "signups": 46
+    },
+    {
+     "day": "2026-11-21",
+     "channel": "partners",
+     "visits": 980,
+     "signups": 50
+    },
+    {
+     "day": "2026-11-22",
+     "channel": "partners",
+     "visits": 1073,
+     "signups": 54
+    }
+   ]
+  },
+  "R1": {
+   "id": "R1",
+   "kind": "document",
+   "source": "notes",
+   "content": [
+    {
+     "id": "paid-search-change-log",
+     "date": "2026-11-17",
+     "title": "Paid search change log",
+     "text": "17 November: main paid search campaign paused pending budget review."
+    },
+    {
+     "id": "marketing-targets",
+     "date": "2026-10-05",
+     "title": "Marketing targets for Q4",
+     "text": "We are happy to pay up to $30 for each new sign-up from paid search ads. Weekly spend is kept by the paid search team."
+    },
+    {
+     "id": "budget-review",
+     "date": "2026-11-12",
+     "title": "Q4 budget review",
+     "text": "Finance is reviewing Q4 marketing spend across paid search, email and partners. No decisions yet."
+    }
+   ]
+  },
+  "R2": {
+   "id": "R2",
+   "kind": "document",
+   "source": "notes",
+   "content": [
+    {
+     "id": "headline-ads",
+     "date": "2026-11-13",
+     "kind": "industry headline",
+     "title": "Search ad prices climb ahead of the holidays",
+     "text": "Industry headline (made up): online education firms report paying more per click for paid search ads this November."
+    },
+    {
+     "id": "paid-search-change-log",
+     "date": "2026-11-17",
+     "title": "Paid search change log",
+     "text": "17 November: main paid search campaign paused pending budget review."
+    }
+   ]
+  },
+  "R3": {
+   "id": "R3",
+   "kind": "document",
+   "source": "notes",
+   "content": [
+    {
+     "id": "marketing-targets",
+     "date": "2026-10-05",
+     "title": "Marketing targets for Q4",
+     "text": "We are happy to pay up to $30 for each new sign-up from paid search ads. Weekly spend is kept by the paid search team."
+    }
+   ]
+  },
+  "R4": {
+   "id": "R4",
+   "kind": "document",
+   "source": "notes",
+   "content": [
+    {
+     "id": "budget-review",
+     "date": "2026-11-12",
+     "title": "Q4 budget review",
+     "text": "Finance is reviewing Q4 marketing spend across paid search, email and partners. No decisions yet."
+    }
+   ]
+  },
+  "R5": {
+   "id": "R5",
+   "kind": "document",
+   "source": "notes",
+   "content": [
+    {
+     "id": "headline-ads",
+     "date": "2026-11-13",
+     "kind": "industry headline",
+     "title": "Search ad prices climb ahead of the holidays",
+     "text": "Industry headline (made up): online education firms report paying more per click for paid search ads this November."
+    },
+    {
+     "id": "headline-apps",
+     "date": "2026-11-18",
+     "kind": "industry headline",
+     "title": "Practice apps chase music learners",
+     "text": "Industry headline (made up): two practice apps launched free tiers for piano beginners, with price promotions planned for December."
+    },
+    {
+     "id": "marketing-targets",
+     "date": "2026-10-05",
+     "title": "Marketing targets for Q4",
+     "text": "We are happy to pay up to $30 for each new sign-up from paid search ads. Weekly spend is kept by the paid search team."
+    }
+   ]
+  },
+  "R6": {
+   "id": "R6",
+   "kind": "history",
+   "source": "past answers",
+   "content": [
+    {
+     "id": "H-011",
+     "date": "2026-09-22",
+     "question": "Why did sign-ups fall in the second week of September?",
+     "answer": "We first said paid search. It was the mobile sign-up form.",
+     "lesson": {
+      "text": "Split by device before naming a channel. We blamed a channel once and it was one device.",
+      "for_conclusions": [
+       "campaign_paused",
+       "partner_ended"
+      ],
+      "needs_query": "by_device"
+     }
+    },
+    {
+     "id": "H-014",
+     "date": "2026-11-16",
+     "question": "How many sign-ups did we get in the week of 9 November?",
+     "answer": "1,819 sign-ups. Sent on Monday morning, before late sign-ups were counted.",
+     "lesson": null
+    },
+    {
+     "id": "T-1229203356",
+     "date": "2026-12-29",
+     "question": "Why did sign-ups drop last week?",
+     "answer": "Sign-ups fell 19.1% after the main paid search campaign was paused",
+     "lesson": {
+      "text": "the headline should lead it what it means for the audience",
+      "for_conclusions": [
+       "campaign_paused"
+      ],
+      "needs_query": null
+     }
+    }
+   ]
+  },
+  "P1": {
+   "id": "P1",
+   "kind": "person",
+   "source": "Sienna",
+   "content": {
+    "question": "What, if anything, changed in the paid search campaigns between 9 and 22 November 2026, and when and why?",
+    "reply": "Yes, we paused the main search campaign on 17 November while finance reviews the budget."
+   }
+  },
+  "P2": {
+   "id": "P2",
+   "kind": "data",
+   "source": "paid-search-spend.csv from Sienna",
+   "content": [
+    {
+     "week_start": "2026-10-26",
+     "channel": "paid_search",
+     "spend": 7728
+    },
+    {
+     "week_start": "2026-11-02",
+     "channel": "paid_search",
+     "spend": 7823
+    },
+    {
+     "week_start": "2026-11-09",
+     "channel": "paid_search",
+     "spend": 7804
+    },
+    {
+     "week_start": "2026-11-16",
+     "channel": "paid_search",
+     "spend": 3440
+    }
+   ]
+  },
+  "L1": {
+   "id": "L1",
+   "kind": "test",
+   "source": "fair_comparison",
+   "content": {
+    "passed": true,
+    "issues": []
+   }
+  },
+  "L2": {
+   "id": "L2",
+   "kind": "test",
+   "source": "rival_explanations",
+   "content": {
+    "passed": true,
+    "segment": "channel:paid_search",
+    "share_of_change_pct": 87,
+    "left_over_pct": 13,
+    "other_shares_pct": {
+     "email": 1,
+     "organic": 8,
+     "partners": 3
+    }
+   }
+  },
+  "L3": {
+   "id": "L3",
+   "kind": "test",
+   "source": "persistence",
+   "content": {
+    "passed": true,
+    "segment": "channel:paid_search",
+    "from_day": "2026-11-17",
+    "daily_change_pct": {
+     "2026-11-16": 1.8,
+     "2026-11-17": -66.3,
+     "2026-11-18": -66.0,
+     "2026-11-19": -66.4,
+     "2026-11-20": -65.2,
+     "2026-11-21": -65.1,
+     "2026-11-22": -65.4
+    },
+    "measured": "visits"
+   }
+  },
+  "L4": {
+   "id": "L4",
+   "kind": "test",
+   "source": "value_for_money",
+   "content": {
+    "passed": true,
+    "segment": "channel:paid_search",
+    "spend_before": 7804,
+    "spend_now": 3440,
+    "spend_saved": 4364,
+    "signups_lost": 316,
+    "saved_per_signup_lost": 13.81,
+    "most_we_pay_per_signup": 30,
+    "meaning": "passed means the lost sign-ups were worth more than the money saved"
+   }
+  }
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "who": "Sam",
+   "kind": "slack",
+   "to": "Leitmotif",
+   "text": "@Leitmotif Why did sign-ups drop last week?",
+   "attachments": []
+  },
+  {
+   "t": 0.0,
+   "who": "orchestrator",
+   "kind": "triage",
+   "verdict": "accept",
+   "why": "Accepted.",
+   "runbook": "why-did-it-change"
+  },
+  {
+   "t": 0.0,
+   "who": "Leitmotif",
+   "kind": "slack",
+   "to": "Sam",
+   "text": "Got it. You want to know “Why did sign-ups drop last week?” to help you decide whether to cut the paid search budget. Updates are available by Slack and email, and everything about this request stays in one thread.",
+   "attachments": []
+  },
+  {
+   "t": 0.01,
+   "who": "Leitmotif",
+   "kind": "email",
+   "to": "Sam <sam@halfstep.example>",
+   "text": "I've started on this. Every update will be in this thread, and in your Slack thread too.",
+   "attachments": []
+  },
+  {
+   "t": 0.01,
+   "who": "orchestrator",
+   "kind": "lessons",
+   "lessons": [
+    {
+     "date": "2026-09-22",
+     "text": "Split by device before naming a channel. We blamed a channel once and it was one device."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "the headline should lead it what it means for the audience"
+    }
+   ]
+  },
+  {
+   "t": 0.01,
+   "who": "orchestrator",
+   "kind": "tool",
+   "tool": "run_test",
+   "args": {
+    "name": "is_it_unusual"
+   },
+   "evidence": {
+    "id": "O1",
+    "kind": "test",
+    "source": "is_it_unusual",
+    "content": {
+     "passed": true,
+     "signups_now": 1533,
+     "signups_before": 1895,
+     "change": -362,
+     "change_pct": -19.1,
+     "normal_range_pct": 8
+    }
+   }
+  },
+  {
+   "t": 0.01,
+   "who": "orchestrator",
+   "kind": "plan",
+   "agents": [
+    "data",
+    "documents",
+    "people",
+    "lead",
+    "visual"
+   ],
+   "stages": [
+    [
+     "data",
+     "documents"
+    ],
+    [
+     "people"
+    ]
+   ],
+   "why": "This needs data, documents and people."
+  },
+  {
+   "t": 2.06,
+   "who": "data",
+   "kind": "tool",
+   "tool": "run_query",
+   "args": {
+    "name": "weekly_totals"
+   },
+   "evidence": {
+    "id": "D1",
+    "kind": "data",
+    "source": "weekly_totals",
+    "content": [
+     {
+      "week_start": "2026-10-26",
+      "visits": 38038,
+      "signups": 1896,
+      "conversion_pct": 4.98
+     },
+     {
+      "week_start": "2026-11-02",
+      "visits": 38059,
+      "signups": 1894,
+      "conversion_pct": 4.98
+     },
+     {
+      "week_start": "2026-11-09",
+      "visits": 38023,
+      "signups": 1895,
+      "conversion_pct": 4.98
+     },
+     {
+      "week_start": "2026-11-16",
+      "visits": 29408,
+      "signups": 1533,
+      "conversion_pct": 5.21
+     }
+    ]
+   }
+  },
+  {
+   "t": 2.06,
+   "who": "data",
+   "kind": "tool",
+   "tool": "run_query",
+   "args": {
+    "name": "by_channel"
+   },
+   "evidence": {
+    "id": "D2",
+    "kind": "data",
+    "source": "by_channel",
+    "content": [
+     {
+      "channel": "paid_search",
+      "signups_before": 566,
+      "signups_now": 250,
+      "change": -316,
+      "change_pct": -55.8,
+      "visits_change_pct": -55.9
+     },
+     {
+      "channel": "organic",
+      "signups_before": 629,
+      "signups_now": 599,
+      "change": -30,
+      "change_pct": -4.8,
+      "visits_change_pct": -4.5
+     },
+     {
+      "channel": "partners",
+      "signups_before": 358,
+      "signups_now": 347,
+      "change": -11,
+      "change_pct": -3.1,
+      "visits_change_pct": -1.2
+     },
+     {
+      "channel": "email",
+      "signups_before": 342,
+      "signups_now": 337,
+      "change": -5,
+      "change_pct": -1.5,
+      "visits_change_pct": -0.8
+     }
+    ]
+   }
+  },
+  {
+   "t": 2.06,
+   "who": "data",
+   "kind": "tool",
+   "tool": "run_query",
+   "args": {
+    "name": "by_device"
+   },
+   "evidence": {
+    "id": "D3",
+    "kind": "data",
+    "source": "by_device",
+    "content": [
+     {
+      "device": "mobile",
+      "signups_before": 947,
+      "signups_now": 765,
+      "change": -182,
+      "change_pct": -19.2,
+      "visits_change_pct": -22.3
+     },
+     {
+      "device": "web",
+      "signups_before": 948,
+      "signups_now": 768,
+      "change": -180,
+      "change_pct": -19.0,
+      "visits_change_pct": -23.0
+     }
+    ]
+   }
+  },
+  {
+   "t": 2.07,
+   "who": "data",
+   "kind": "tool",
+   "tool": "run_query",
+   "args": {
+    "name": "by_day"
+   },
+   "evidence": {
+    "id": "D4",
+    "kind": "data",
+    "source": "by_day",
+    "content": [
+     {
+      "day": "2026-11-16",
+      "signups_now": 275,
+      "signups_before": 270,
+      "change_pct": 1.9
+     },
+     {
+      "day": "2026-11-17",
+      "signups_now": 208,
+      "signups_before": 275,
+      "change_pct": -24.4
+     },
+     {
+      "day": "2026-11-18",
+      "signups_now": 208,
+      "signups_before": 267,
+      "change_pct": -22.1
+     },
+     {
+      "day": "2026-11-19",
+      "signups_now": 199,
+      "signups_before": 266,
+      "change_pct": -25.2
+     },
+     {
+      "day": "2026-11-20",
+      "signups_now": 190,
+      "signups_before": 247,
+      "change_pct": -23.1
+     },
+     {
+      "day": "2026-11-21",
+      "signups_now": 220,
+      "signups_before": 266,
+      "change_pct": -17.3
+     },
+     {
+      "day": "2026-11-22",
+      "signups_now": 233,
+      "signups_before": 304,
+      "change_pct": -23.4
+     }
+    ]
+   }
+  },
+  {
+   "t": 2.07,
+   "who": "data",
+   "kind": "tool",
+   "tool": "run_query",
+   "args": {
+    "name": "channel_by_day"
+   },
+   "evidence": {
+    "id": "D5",
+    "kind": "data",
+    "source": "channel_by_day",
+    "content": [
+     {
+      "day": "2026-11-16",
+      "channel": "email",
+      "visits": 643,
+      "signups": 51
+     },
+     {
+      "day": "2026-11-17",
+      "channel": "email",
+      "visits": 605,
+      "signups": 49
+     },
+     {
+      "day": "2026-11-18",
+      "channel": "email",
+      "visits": 580,
+      "signups": 46
+     },
+     {
+      "day": "2026-11-19",
+      "channel": "email",
+      "visits": 577,
+      "signups": 45
+     },
+     {
+      "day": "2026-11-20",
+      "channel": "email",
+      "visits": 540,
+      "signups": 43
+     },
+     {
+      "day": "2026-11-21",
+      "channel": "email",
+      "visits": 603,
+      "signups": 50
+     },
+     {
+      "day": "2026-11-22",
+      "channel": "email",
+      "visits": 647,
+      "signups": 53
+     },
+     {
+      "day": "2026-11-16",
+      "channel": "organic",
+      "visits": 1774,
+      "signups": 90
+     },
+     {
+      "day": "2026-11-17",
+      "channel": "organic",
+      "visits": 1685,
+      "signups": 83
+     },
+     {
+      "day": "2026-11-18",
+      "channel": "organic",
+      "visits": 1701,
+      "signups": 87
+     },
+     {
+      "day": "2026-11-19",
+      "channel": "organic",
+      "visits": 1650,
+      "signups": 78
+     },
+     {
+      "day": "2026-11-20",
+      "channel": "organic",
+      "visits": 1541,
+      "signups": 75
+     },
+     {
+      "day": "2026-11-21",
+      "channel": "organic",
+      "visits": 1762,
+      "signups": 91
+     },
+     {
+      "day": "2026-11-22",
+      "channel": "organic",
+      "visits": 1842,
+      "signups": 95
+     },
+     {
+      "day": "2026-11-16",
+      "channel": "paid_search",
+      "visits": 2095,
+      "signups": 83
+     },
+     {
+      "day": "2026-11-17",
+      "channel": "paid_search",
+      "visits": 689,
+      "signups": 27
+     },
+     {
+      "day": "2026-11-18",
+      "channel": "paid_search",
+      "visits": 666,
+      "signups": 26
+     },
+     {
+      "day": "2026-11-19",
+      "channel": "paid_search",
+      "visits": 680,
+      "signups": 28
+     },
+     {
+      "day": "2026-11-20",
+      "channel": "paid_search",
+      "visits": 641,
+      "signups": 26
+     },
+     {
+      "day": "2026-11-21",
+      "channel": "paid_search",
+      "visits": 708,
+      "signups": 29
+     },
+     {
+      "day": "2026-11-22",
+      "channel": "paid_search",
+      "visits": 775,
+      "signups": 31
+     },
+     {
+      "day": "2026-11-16",
+      "channel": "partners",
+      "visits": 1059,
+      "signups": 51
+     },
+     {
+      "day": "2026-11-17",
+      "channel": "partners",
+      "visits": 1013,
+      "signups": 49
+     },
+     {
+      "day": "2026-11-18",
+      "channel": "partners",
+      "visits": 997,
+      "signups": 49
+     },
+     {
+      "day": "2026-11-19",
+      "channel": "partners",
+      "visits": 954,
+      "signups": 48
+     },
+     {
+      "day": "2026-11-20",
+      "channel": "partners",
+      "visits": 928,
+      "signups": 46
+     },
+     {
+      "day": "2026-11-21",
+      "channel": "partners",
+      "visits": 980,
+      "signups": 50
+     },
+     {
+      "day": "2026-11-22",
+      "channel": "partners",
+      "visits": 1073,
+      "signups": 54
+     }
+    ]
+   }
+  },
+  {
+   "t": 2.67,
+   "who": "documents",
+   "kind": "tool",
+   "tool": "search_documents",
+   "args": {
+    "words": "sign-ups paid search campaign budget change November 2026"
+   },
+   "evidence": {
+    "id": "R1",
+    "kind": "document",
+    "source": "notes",
+    "content": [
+     {
+      "id": "paid-search-change-log",
+      "date": "2026-11-17",
+      "title": "Paid search change log",
+      "text": "17 November: main paid search campaign paused pending budget review."
+     },
+     {
+      "id": "marketing-targets",
+      "date": "2026-10-05",
+      "title": "Marketing targets for Q4",
+      "text": "We are happy to pay up to $30 for each new sign-up from paid search ads. Weekly spend is kept by the paid search team."
+     },
+     {
+      "id": "budget-review",
+      "date": "2026-11-12",
+      "title": "Q4 budget review",
+      "text": "Finance is reviewing Q4 marketing spend across paid search, email and partners. No decisions yet."
+     }
+    ]
+   }
+  },
+  {
+   "t": 2.67,
+   "who": "documents",
+   "kind": "tool",
+   "tool": "search_documents",
+   "args": {
+    "words": "pricing promotion discount November"
+   },
+   "evidence": {
+    "id": "R2",
+    "kind": "document",
+    "source": "notes",
+    "content": [
+     {
+      "id": "headline-ads",
+      "date": "2026-11-13",
+      "kind": "industry headline",
+      "title": "Search ad prices climb ahead of the holidays",
+      "text": "Industry headline (made up): online education firms report paying more per click for paid search ads this November."
+     },
+     {
+      "id": "paid-search-change-log",
+      "date": "2026-11-17",
+      "title": "Paid search change log",
+      "text": "17 November: main paid search campaign paused pending budget review."
+     }
+    ]
+   }
+  },
+  {
+   "t": 2.67,
+   "who": "documents",
+   "kind": "tool",
+   "tool": "search_documents",
+   "args": {
+    "words": "sign-up page release bug web mobile"
+   },
+   "evidence": {
+    "id": "R3",
+    "kind": "document",
+    "source": "notes",
+    "content": [
+     {
+      "id": "marketing-targets",
+      "date": "2026-10-05",
+      "title": "Marketing targets for Q4",
+      "text": "We are happy to pay up to $30 for each new sign-up from paid search ads. Weekly spend is kept by the paid search team."
+     }
+    ]
+   }
+  },
+  {
+   "t": 2.67,
+   "who": "documents",
+   "kind": "tool",
+   "tool": "search_documents",
+   "args": {
+    "words": "partner agreement email organic tracking holiday"
+   },
+   "evidence": {
+    "id": "R4",
+    "kind": "document",
+    "source": "notes",
+    "content": [
+     {
+      "id": "budget-review",
+      "date": "2026-11-12",
+      "title": "Q4 budget review",
+      "text": "Finance is reviewing Q4 marketing spend across paid search, email and partners. No decisions yet."
+     }
+    ]
+   }
+  },
+  {
+   "t": 2.67,
+   "who": "documents",
+   "kind": "tool",
+   "tool": "search_documents",
+   "args": {
+    "words": "industry headline online music lessons competitor ads"
+   },
+   "evidence": {
+    "id": "R5",
+    "kind": "document",
+    "source": "notes",
+    "content": [
+     {
+      "id": "headline-ads",
+      "date": "2026-11-13",
+      "kind": "industry headline",
+      "title": "Search ad prices climb ahead of the holidays",
+      "text": "Industry headline (made up): online education firms report paying more per click for paid search ads this November."
+     },
+     {
+      "id": "headline-apps",
+      "date": "2026-11-18",
+      "kind": "industry headline",
+      "title": "Practice apps chase music learners",
+      "text": "Industry headline (made up): two practice apps launched free tiers for piano beginners, with price promotions planned for December."
+     },
+     {
+      "id": "marketing-targets",
+      "date": "2026-10-05",
+      "title": "Marketing targets for Q4",
+      "text": "We are happy to pay up to $30 for each new sign-up from paid search ads. Weekly spend is kept by the paid search team."
+     }
+    ]
+   }
+  },
+  {
+   "t": 2.67,
+   "who": "documents",
+   "kind": "tool",
+   "tool": "search_history",
+   "args": {},
+   "evidence": {
+    "id": "R6",
+    "kind": "history",
+    "source": "past answers",
+    "content": [
+     {
+      "id": "H-011",
+      "date": "2026-09-22",
+      "question": "Why did sign-ups fall in the second week of September?",
+      "answer": "We first said paid search. It was the mobile sign-up form.",
+      "lesson": {
+       "text": "Split by device before naming a channel. We blamed a channel once and it was one device.",
+       "for_conclusions": [
+        "campaign_paused",
+        "partner_ended"
+       ],
+       "needs_query": "by_device"
+      }
+     },
+     {
+      "id": "H-014",
+      "date": "2026-11-16",
+      "question": "How many sign-ups did we get in the week of 9 November?",
+      "answer": "1,819 sign-ups. Sent on Monday morning, before late sign-ups were counted.",
+      "lesson": null
+     },
+     {
+      "id": "T-1229203356",
+      "date": "2026-12-29",
+      "question": "Why did sign-ups drop last week?",
+      "answer": "Sign-ups fell 19.1% after the main paid search campaign was paused",
+      "lesson": {
+       "text": "the headline should lead it what it means for the audience",
+       "for_conclusions": [
+        "campaign_paused"
+       ],
+       "needs_query": null
+      }
+     }
+    ]
+   }
+  },
+  {
+   "t": 11.18,
+   "who": "documents",
+   "kind": "finding",
+   "text": "**Documents report: sign-ups, week of 16 November against week of 9 November 2026**\n\nI searched notes, headlines and past answers only. I did not check the sign-up numbers, so I have not confirmed the drop or found its cause.\n\n**Company notes**\n| Date | Note | What it says |\n|---|---|---|\n| 17 Nov | Paid search change log | \"Main paid search campaign paused pending budget review.\" This falls inside the week. |\n| 12 Nov | Q4 budget review | Finance is reviewing Q4 spend on paid search, email and partners. \"No decisions yet.\" |\n| 5 Oct | Q4 marketing targets (background) | Halfstep is happy to pay up to $30 for each new sign-up from paid search ads. The paid search team keeps weekly spend. |\n\n**Industry headlines (not evidence about Halfstep; both marked \"made up\")**\n- **13 Nov:** Online education firms report paying more per click for paid search ads this November.\n- **18 Nov:** Two practice apps launched free tiers for piano beginners. They plan price promotions in December.\n\n**Past answers**\n- **22 Sep (H-011):** A September drop was first blamed on paid search. It was actually the mobile sign-up form. The lesson is to split by device before naming a channel.\n- **16 Nov (H-014):** The week of 9 November was reported as 1,819 sign-ups. That was sent before late sign-ups were counted, so don't use it as the baseline without rechecking.\n- **29 Dec (T-1229203356):** It answers the same question: \"Sign-ups fell 19.1% after the main paid search campaign was paused.\"\n  - It is dated after the week in question, and it doesn't say which week it means.\n  - It shows that one thing followed another, not that the pause caused the fall. The 19.1% needs checking.\n  - Its lesson is to lead the headline with what the finding means for the audience.\n\n**Not found**\nMy searches returned no company notes about a price change, promotion, sign-up page release or bug, partner change, tracking problem or holiday. This does not rule any of them out.\n\n**For the budget decision**\nThese documents don't support either keeping or cutting the paid search budget. Still needed:\n- **Data checks:** whether the drop is unusual and the comparison fair, then a split by device and channel and a look at the days.\n- **Sienna (paid search):** weekly spend and paid search sign-ups for both weeks, and exactly when and why the campaign was paused.\n- **Priya (sign-up pages):** whether anything changed or broke on web or mobile."
+  },
+  {
+   "t": 12.5,
+   "who": "data",
+   "kind": "finding",
+   "text": "**The drop is in paid search visits, and it starts on Tuesday, November 17. Don't decide on the budget from this alone.**\n\n**The weeks**\n\n| Week of | Visits | Sign-ups | Conversion |\n|---|---|---|---|\n| Oct 26 | 38,038 | 1,896 | 4.98% |\n| Nov 2 | 38,059 | 1,894 | 4.98% |\n| Nov 9 | 38,023 | 1,895 | 4.98% |\n| Nov 16 | 29,408 | 1,533 | 5.21% |\n\nSign-ups fell by 362, or 19%. The three earlier weeks were almost flat, so this stands out.\n\n**By channel**\n\n| Channel | Sign-ups change | Visits change |\n|---|---|---|\n| Paid search | -316 (-55.8%) | -55.9% |\n| Organic | -30 (-4.8%) | -4.5% |\n| Partners | -11 (-3.1%) | -1.2% |\n| Email | -5 (-1.5%) | -0.8% |\n\n- Paid search is 316 of the 362 lost sign-ups, about 87%.\n- The other 46 are spread across the other three channels, mostly organic. I don't know why.\n- Paid search sign-ups fell in line with its visits. So the problem is fewer visits, not weaker conversion.\n- Total conversion rose while sign-ups fell. That fits with losing paid visits, which convert below the other channels (about 4.0% against 5.5% this week).\n\n**By device**\n\nWeb fell 19.0% and mobile fell 19.2%. The drop is not specific to one device.\n\n**By day**\n\n- Monday, November 16 was normal: 275 sign-ups against 270 the Monday before.\n- Every day from Tuesday to Sunday was down 17% to 25%.\n- Paid search visits went from 2,095 on Monday to 689 on Tuesday. They stayed between 641 and 775 through Sunday.\n- If that level holds, a full week would lose more than last week did. Monday was still normal in last week's total.\n\n**The budget decision**\n\nThese results show where sign-ups were lost, not whether paid search is worth its cost. I have no spend data here. Fewer visits could mean spend went down, or that the same money bought less.\n\nPlease ask Sienna, who runs paid search campaigns:\n1. What was paid search spend each day from November 9 to 22?\n2. Did anything change in the campaigns, budget or bids around November 17?\n\n**Not checked**\n\nI could only run the data queries. I did not run the formal tests for unusual change or a fair comparison, such as holidays, promotions or missing data. I also did not test any cause."
+  },
+  {
+   "t": 151.75,
+   "who": "Leitmotif",
+   "kind": "slack",
+   "to": "Sienna",
+   "text": "Hi Sienna, I'm Leit, running an exploratory analysis for Sam: “Why did sign-ups drop last week?” What, if anything, changed in the paid search campaigns between 9 and 22 November 2026, and when and why?",
+   "attachments": []
+  },
+  {
+   "t": 151.75,
+   "who": "Sienna",
+   "kind": "slack",
+   "to": "Leitmotif",
+   "text": "Yes, we paused the main search campaign on 17 November while finance reviews the budget.",
+   "attachments": []
+  },
+  {
+   "t": 151.75,
+   "who": "people",
+   "kind": "tool",
+   "tool": "ask_person",
+   "args": {
+    "person": "sienna",
+    "question": "What, if anything, changed in the paid search campaigns between 9 and 22 November 2026, and when and why?"
+   },
+   "evidence": {
+    "id": "P1",
+    "kind": "person",
+    "source": "Sienna",
+    "content": {
+     "question": "What, if anything, changed in the paid search campaigns between 9 and 22 November 2026, and when and why?",
+     "reply": "Yes, we paused the main search campaign on 17 November while finance reviews the budget."
+    }
+   }
+  },
+  {
+   "t": 154.78,
+   "who": "Leitmotif",
+   "kind": "slack",
+   "to": "Sienna",
+   "text": "Hi again Sienna, it's Leit, still on the analysis for Sam. Could you share paid search spend for each day from 9 to 22 November 2026?",
+   "attachments": [],
+   "topic": "data"
+  },
+  {
+   "t": 154.78,
+   "who": "Sienna",
+   "kind": "slack",
+   "to": "Leitmotif",
+   "text": "Here you go. This is what I have, by week.",
+   "attachments": [
+    "paid-search-spend.csv"
+   ],
+   "topic": "data"
+  },
+  {
+   "t": 154.78,
+   "who": "people",
+   "kind": "tool",
+   "tool": "request_data",
+   "args": {
+    "person": "sienna",
+    "question": "Could you share paid search spend for each day from 9 to 22 November 2026?"
+   },
+   "evidence": {
+    "id": "P2",
+    "kind": "data",
+    "source": "paid-search-spend.csv from Sienna",
+    "content": [
+     {
+      "week_start": "2026-10-26",
+      "channel": "paid_search",
+      "spend": 7728
+     },
+     {
+      "week_start": "2026-11-02",
+      "channel": "paid_search",
+      "spend": 7823
+     },
+     {
+      "week_start": "2026-11-09",
+      "channel": "paid_search",
+      "spend": 7804
+     },
+     {
+      "week_start": "2026-11-16",
+      "channel": "paid_search",
+      "spend": 3440
+     }
+    ]
+   }
+  },
+  {
+   "t": 162.79,
+   "who": "people",
+   "kind": "finding",
+   "text": "**Sign-ups fell mainly because the main paid search campaign was paused on 17 November, while finance reviews the budget.** I wouldn't decide on a cut yet. The early numbers don't favour one, but the formal tests haven't been run.\n\n**Why I think it was the pause**\n- Sienna, who runs paid search, confirmed the pause. The change log says the same.\n- Paid search visits fell from 2,095 on Monday 16 to 689 on Tuesday 17, and stayed low all week.\n- Weekly paid search spend fell from $7,804 to $3,440.\n\n**How much it explains**\n- Sign-ups fell by 362, from 1,895 to 1,533.\n- Paid search accounts for 316 of those, about 87%.\n- The other 46 are unexplained. They are mostly in organic.\n\n**The budget decision**\n\nThese are my own rough calculations from the figures above:\n\n| | Week of 9 Nov | Week of 16 Nov |\n|---|---|---|\n| Paid search spend | $7,804 | $3,440 |\n| Paid search sign-ups (approx.) | 566 | 250 |\n| Cost per sign-up (approx.) | $14 | $14 |\n\n- The pause saved $4,364 and coincided with 316 fewer paid search sign-ups. That is about $14 for each one.\n- The company is happy to pay up to $30 per paid search sign-up.\n- On this view, the paused spend was worth it. This is not a confirmed \"keep\" recommendation, because I haven't run the value-for-money test.\n- Monday was still normal, so another full week paused would probably lose more than 316.\n\n**Not checked**\n- I haven't formally tested whether the drop is unusual or the comparison is fair. The three earlier weeks were almost flat.\n- I haven't tested other explanations or whether the drop persists.\n- Sienna sent weekly spend, not the daily figures I asked for.\n\n**Before anyone decides**\nRun the value-for-money and cause tests. Tell finance that the pause under review appears to be costing sign-ups now."
+  },
+  {
+   "t": 165.47,
+   "who": "lead",
+   "kind": "tool",
+   "tool": "run_test",
+   "args": {
+    "name": "fair_comparison"
+   },
+   "evidence": {
+    "id": "L1",
+    "kind": "test",
+    "source": "fair_comparison",
+    "content": {
+     "passed": true,
+     "issues": []
+    }
+   }
+  },
+  {
+   "t": 165.47,
+   "who": "lead",
+   "kind": "tool",
+   "tool": "run_test",
+   "args": {
+    "name": "rival_explanations",
+    "segment": "channel:paid_search"
+   },
+   "evidence": {
+    "id": "L2",
+    "kind": "test",
+    "source": "rival_explanations",
+    "content": {
+     "passed": true,
+     "segment": "channel:paid_search",
+     "share_of_change_pct": 87,
+     "left_over_pct": 13,
+     "other_shares_pct": {
+      "email": 1,
+      "organic": 8,
+      "partners": 3
+     }
+    }
+   }
+  },
+  {
+   "t": 165.47,
+   "who": "lead",
+   "kind": "tool",
+   "tool": "run_test",
+   "args": {
+    "name": "persistence",
+    "segment": "channel:paid_search",
+    "from_day": "2026-11-17"
+   },
+   "evidence": {
+    "id": "L3",
+    "kind": "test",
+    "source": "persistence",
+    "content": {
+     "passed": true,
+     "segment": "channel:paid_search",
+     "from_day": "2026-11-17",
+     "daily_change_pct": {
+      "2026-11-16": 1.8,
+      "2026-11-17": -66.3,
+      "2026-11-18": -66.0,
+      "2026-11-19": -66.4,
+      "2026-11-20": -65.2,
+      "2026-11-21": -65.1,
+      "2026-11-22": -65.4
+     },
+     "measured": "visits"
+    }
+   }
+  },
+  {
+   "t": 165.47,
+   "who": "lead",
+   "kind": "tool",
+   "tool": "run_test",
+   "args": {
+    "name": "value_for_money",
+    "segment": "channel:paid_search"
+   },
+   "evidence": {
+    "id": "L4",
+    "kind": "test",
+    "source": "value_for_money",
+    "content": {
+     "passed": true,
+     "segment": "channel:paid_search",
+     "spend_before": 7804,
+     "spend_now": 3440,
+     "spend_saved": 4364,
+     "signups_lost": 316,
+     "saved_per_signup_lost": 13.81,
+     "most_we_pay_per_signup": 30,
+     "meaning": "passed means the lost sign-ups were worth more than the money saved"
+    }
+   }
+  },
+  {
+   "t": 175.22,
+   "who": "checks",
+   "kind": "blocked",
+   "draft": {
+    "conclusion": "campaign_paused",
+    "segment": "channel:paid_search",
+    "headline": "Keep paid search: pausing it lost sign-ups worth more than the money saved",
+    "for_the_decision": "Don't cut: the paused spend was worth it, but this doesn't settle smaller or targeted cuts.",
+    "recommendation": "keep",
+    "claims": [
+     {
+      "kind": "finding",
+      "text": "Sign-ups fell from 1,895 to 1,533, a drop of 19.1% that is well outside the normal range of 8%.",
+      "evidence": [
+       "O1"
+      ]
+     },
+     {
+      "kind": "finding",
+      "text": "The two weeks passed the fair comparison check, with no issues found.",
+      "evidence": [
+       "L1"
+      ]
+     },
+     {
+      "kind": "finding",
+      "text": "Web fell 19.0% and mobile fell 19.2%, so the drop is not one device.",
+      "evidence": [
+       "D3"
+      ]
+     },
+     {
+      "kind": "cause",
+      "text": "The pause of the main paid search campaign on 17 November is the main cause, and paid search accounts for 87% of the drop.",
+      "evidence": [
+       "L2",
+       "L3",
+       "P1",
+       "R1"
+      ]
+     },
+     {
+      "kind": "finding",
+      "text": "Paid search visits were up 1.8% on Monday the 16th, then down between 65.1% and 66.4% on each day from the 17th to the 22nd.",
+      "evidence": [
+       "L3"
+      ]
+     },
+     {
+      "kind": "reported",
+      "text": "Sienna, who runs paid search, says the main search campaign was paused on 17 November while finance reviews the budget.",
+      "evidence": [
+       "P1"
+      ]
+     },
+     {
+      "kind": "finding",
+      "text": "Spend fell from $7,804 to $3,440, saving $4,364 while paid search lost 316 sign-ups.",
+      "evidence": [
+       "L4"
+      ]
+     },
+     {
+      "kind": "finding",
+      "text": "That is $13.81 saved for each sign-up lost, below the $30 we are happy to pay for one.",
+      "evidence": [
+       "L4",
+       "R1"
+      ]
+     },
+     {
+      "kind": "unknown",
+      "text": "The other 13% of the drop is not explained; organic is the largest part of it, at 8% of the total change.",
+      "evidence": [
+       "L2"
+      ]
+     }
+    ],
+    "least_sure": "Whether the $13.81 average holds for smaller or different cuts, since it comes from one week with one pause.",
+    "not_checked": "Daily spend, results by keyword or campaign, the long-term value of a sign-up, and why organic fell."
+   },
+   "problems": [
+    {
+     "check": "numbers",
+     "message": "Claim 5: 16 doesn't match any number in the evidence cited."
+    },
+    {
+     "check": "numbers",
+     "message": "Claim 5: 17 doesn't match any number in the evidence cited."
+    },
+    {
+     "check": "numbers",
+     "message": "Claim 5: 22 doesn't match any number in the evidence cited."
+    },
+    {
+     "check": "history",
+     "message": "On 16 November we said there were 1,819 sign-ups in the week of 9 November. Now it's 1,895. Explain the difference before this goes out.",
+     "fix": "Add a claim of kind history that cites H-014. Describe the old answer by its date, not its ID."
+    }
+   ]
+  },
+  {
+   "t": 180.77,
+   "who": "checks",
+   "kind": "passed",
+   "draft": {
+    "conclusion": "campaign_paused",
+    "segment": "channel:paid_search",
+    "headline": "Keep paid search: pausing it lost sign-ups worth more than the money saved",
+    "for_the_decision": "Don't cut: the paused spend was worth it, but this doesn't settle smaller or targeted cuts.",
+    "recommendation": "keep",
+    "claims": [
+     {
+      "kind": "finding",
+      "text": "Sign-ups fell from 1,895 to 1,533, a drop of 19.1% that is well outside the normal range of 8%.",
+      "evidence": [
+       "O1"
+      ]
+     },
+     {
+      "kind": "history",
+      "text": "Our earlier answer of 1,819 sign-ups for the week of 9 November was sent before late sign-ups were counted, and the figure is now 1,895.",
+      "evidence": [
+       "H-014",
+       "O1"
+      ]
+     },
+     {
+      "kind": "finding",
+      "text": "The two weeks passed the fair comparison check, with no issues found.",
+      "evidence": [
+       "L1"
+      ]
+     },
+     {
+      "kind": "finding",
+      "text": "Web fell 19.0% and mobile fell 19.2%, so the drop is not one device.",
+      "evidence": [
+       "D3"
+      ]
+     },
+     {
+      "kind": "cause",
+      "text": "The pause of the main paid search campaign on 17 November is the main cause, and paid search accounts for 87% of the drop.",
+      "evidence": [
+       "L2",
+       "L3",
+       "P1",
+       "R1"
+      ]
+     },
+     {
+      "kind": "finding",
+      "text": "Paid search visits were up 1.8% on the first day of the week, then down between 65.1% and 66.4% on every later day.",
+      "evidence": [
+       "L3"
+      ]
+     },
+     {
+      "kind": "reported",
+      "text": "Sienna, who runs paid search, says the main search campaign was paused on 17 November while finance reviews the budget.",
+      "evidence": [
+       "P1"
+      ]
+     },
+     {
+      "kind": "finding",
+      "text": "Spend fell from $7,804 to $3,440, saving $4,364 while paid search lost 316 sign-ups.",
+      "evidence": [
+       "L4"
+      ]
+     },
+     {
+      "kind": "finding",
+      "text": "That is $13.81 saved for each sign-up lost, below the $30 we are happy to pay for one.",
+      "evidence": [
+       "L4",
+       "R1"
+      ]
+     },
+     {
+      "kind": "unknown",
+      "text": "The other 13% of the drop is not explained; organic is the largest part of it, at 8% of the total change.",
+      "evidence": [
+       "L2"
+      ]
+     }
+    ],
+    "least_sure": "Whether the $13.81 average holds for smaller or different cuts, since it comes from one week with one pause.",
+    "not_checked": "Daily spend, results by keyword or campaign, the long-term value of a sign-up, and why organic fell."
+   },
+   "problems": []
+  },
+  {
+   "t": 185.66,
+   "who": "visual",
+   "kind": "design",
+   "design": {
+    "title": "Keep paid search: pausing it lost sign-ups worth more than the money saved",
+    "takeaway": "Don't cut on this evidence. Smaller or targeted cuts aren't settled: this is one week, one pause.",
+    "breakdown": "by_channel",
+    "mark_day": "2026-11-17",
+    "mark_label": "Search ads paused",
+    "big_number": "cost_per_signup",
+    "why": "It leads with the decision, shows the saving per lost sign-up, and shows that paid search drove most of the drop from the day of the pause."
+   },
+   "problems": []
+  },
+  {
+   "t": 185.86,
+   "who": "orchestrator",
+   "kind": "output",
+   "files": [
+    "slide.pptx",
+    "summary.md"
+   ]
+  },
+  {
+   "t": 200.41,
+   "who": "orchestrator",
+   "kind": "approval",
+   "allowed": true,
+   "why": "approved by analyst",
+   "decision": {
+    "approved": true,
+    "by": "analyst",
+    "fingerprint": "69b900f45d48900a",
+    "seconds": 15
+   }
+  },
+  {
+   "t": 200.45,
+   "who": "Leitmotif",
+   "kind": "slack",
+   "to": "Sam",
+   "text": "Keep paid search: pausing it lost sign-ups worth more than the money saved\n\nYour slide is attached, ready for the meeting, with a summary of the evidence behind it. Reply here if anything is unclear.",
+   "attachments": [
+    "slide.pptx",
+    "summary.md"
+   ]
+  },
+  {
+   "t": 200.45,
+   "who": "Leitmotif",
+   "kind": "email",
+   "to": "Sam <sam@halfstep.example>",
+   "text": "Keep paid search: pausing it lost sign-ups worth more than the money saved\n\nYour slide is attached, ready for the meeting, with a summary of the evidence behind it. Reply here if anything is unclear.",
+   "attachments": [
+    "slide.pptx",
+    "summary.md"
+   ]
+  }
+ ],
+ "tokens": 61190
+}

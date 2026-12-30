@@ -1,0 +1,5 @@
+framing_question: What will you decide with this answer?
+fields:
+  metric: {required: true, allowed: [signups]}
+  week_start: {required: true, help: The Monday of the week you're asking about}
+  decision: {required: true, help: What the answer is for}

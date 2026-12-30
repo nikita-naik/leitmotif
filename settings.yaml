@@ -1,0 +1,13 @@
+# People can edit this file. Agents cannot.
+model: claude-sonnet-5-6
+max_tokens_per_reply: 4000
+
+repo_url: "https://github.com/nikita-naik/leitmotif"   # shown on the demo page
+
+limits:
+  turns_per_agent: 12        # replies one agent may take
+  drafts: 3                  # answers it may submit before a person takes over
+  tokens_per_request: 400000 # stop and ask a person beyond this
+
+autonomy:
+  correct_in_a_row: 20       # then this runbook no longer needs approval

@@ -1,0 +1,6 @@
+# Who agents may ask, and about what. Everyone here is made up.
+sienna: {name: Sienna, owns: paid search campaigns}
+tom:   {name: Tom,   owns: partner agreements}
+priya: {name: Priya, owns: the sign-up pages on web and mobile}
+lena:  {name: Lena,  owns: pricing and promotions}
+agency: {name: Brightside Agency, owns: ad creative, external: true}
